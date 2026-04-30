@@ -6,7 +6,7 @@ Ubuntu 26.04 一键初始化工具。一个命令搞定换源、装工具、关 
 
 ```bash
 # 下载二进制
-curl -sSL https://github.com/SCADA2019/ubuntu-init/releases/latest/download/ubuntu-init -o /usr/local/bin/ubuntu-init
+curl -sSL https://github.com/gediscover/ubuntu-init/releases/latest/download/ubuntu-init -o /usr/local/bin/ubuntu-init
 chmod +x /usr/local/bin/ubuntu-init
 
 # 或者从源码编译
@@ -46,7 +46,7 @@ sudo ubuntu-init dev    # 装开发环境
 ## 开发
 
 ```bash
-git clone https://github.com/SCADA2019/ubuntu-init
+git clone https://github.com/gediscover/ubuntu-init
 cd ubuntu-init
 cargo build --release
 ./target/release/ubuntu-init
