@@ -2,17 +2,17 @@
 # ubuntu-init 一键安装脚本
 set -e
 
-REPO="SCADA2019/ubuntu-init"
+REPO="gediscover/ubuntu-init"
 VERSION="0.1.0"
 BINARY_URL="https://github.com/${REPO}/releases/download/v${VERSION}/ubuntu-init"
 
 echo "安装 ubuntu-init v${VERSION}..."
 
-# 检测架构
 ARCH=$(uname -m)
+# 当前仅提供 x86_64 二进制
 case $ARCH in
-    x86_64)  BINARY_URL="${BINARY_URL}-amd64" ;;
-    aarch64) BINARY_URL="${BINARY_URL}-arm64" ;;
+    x86_64)  : ;;  # 直接使用默认名称
+    aarch64) echo "暂不支持 ARM64 架构，请从源码编译"; exit 1 ;;
     *)       echo "不支持的架构: $ARCH"; exit 1 ;;
 esac
 
