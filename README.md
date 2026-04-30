@@ -26,6 +26,8 @@ sudo ubuntu-init tools  # 装基础工具
 sudo ubuntu-init nosnap # 关 Snap
 ubuntu-init gnome       # GNOME 优化
 sudo ubuntu-init dev    # 装开发环境
+sudo ubuntu-init chrome # 安装 Google Chrome（最新版，免密码）
+sudo ubuntu-init inputmethod # 配置 fcitx5 + Rime 输入法
 ```
 
 ## 免费版 vs 付费版
